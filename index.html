@@ -1,0 +1,817 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tianna Cooper | RIGHTAGENT</title>
+
+<style>
+:root {
+    --plum: #38133f;
+    --emerald: #296653;
+    --cream: #faf7f2;
+    --mint: #e3efe8;
+    --text: #453e46;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.15;
+}
+
+h2 {
+    font-size: clamp(32px, 5vw, 52px);
+    color: var(--plum);
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: var(--plum);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 24px 7%;
+    background: var(--cream);
+    border-bottom: 1px solid #ded5df;
+}
+
+.brand {
+    color: var(--plum);
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+nav a {
+    color: var(--plum);
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 18px;
+}
+
+nav a:hover {
+    color: var(--emerald);
+}
+
+.hero {
+    padding: 110px 8%;
+    background:
+        radial-gradient(circle at 90% 20%, #704079, transparent 45%),
+        linear-gradient(135deg, #260c2c, #38133f);
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 100px);
+    margin: 25px 0;
+    max-width: 950px;
+}
+
+.hero h1 em {
+    color: #b9e0cd;
+}
+
+.hero p {
+    max-width: 700px;
+    font-size: 18px;
+    color: #eee4ef;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--emerald);
+    margin-bottom: 18px;
+}
+
+.hero .eyebrow {
+    color: #b9e0cd;
+}
+
+.button {
+    display: inline-block;
+    background: var(--emerald);
+    color: white;
+    padding: 15px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 12px 0;
+    transition: transform .2s, background .2s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    background: #194b3b;
+}
+
+a:focus-visible, video:focus-visible {
+    outline: 3px solid #b78d43;
+    outline-offset: 5px;
+}
+
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 6%;
+}
+
+.section-intro {
+    max-width: 750px;
+    font-size: 17px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e5dce6;
+    border-radius: 22px;
+    padding: 30px;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 35px #38133f12;
+}
+
+.number {
+    color: var(--emerald);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.monogram {
+    background: var(--plum);
+    color: #e3efe8;
+    min-height: 250px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.monogram strong {
+    font-family: Georgia, serif;
+    font-size: 85px;
+    font-weight: normal;
+}
+
+.monogram span {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.product-image {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    border: 1px solid #ded5df;
+    box-shadow: 0 20px 45px #38133f15;
+}
+
+.preview-frame {
+    background: white;
+    border-radius: 25px;
+    padding: 15px;
+    margin: 35px 0;
+}
+
+.preview-label {
+    font-size: 12px;
+    color: var(--emerald);
+    letter-spacing: 2px;
+    padding: 8px 12px;
+}
+
+.feature-band {
+    background: var(--mint);
+}
+
+.media-card {
+    background: white;
+    border: 1px solid #e5dce6;
+    border-radius: 24px;
+    padding: 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 30px #38133f08;
+}
+
+.media-card h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+video, iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: 0;
+    border-radius: 15px;
+    background: #19151a;
+}
+
+video {
+    object-fit: contain;
+}
+
+.media-note {
+    font-size: 13px;
+    color: #625a63;
+    margin-top: 15px;
+}
+
+.ethics {
+    background: var(--plum);
+    color: white;
+}
+
+.ethics h2 {
+    color: white;
+}
+
+.ethics .eyebrow {
+    color: #b9e0cd;
+}
+
+.ethics .card {
+    background: #502658;
+    border-color: #805487;
+}
+
+.ethics h3 {
+    color: #ccebdc;
+}
+
+.ethics .number {
+    color: #b9e0cd;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: var(--mint);
+    color: #194b3b;
+    border: 1px solid #c4dace;
+    padding: 12px 20px;
+    border-radius: 40px;
+    font-size: 14px;
+}
+
+.quote {
+    border-left: 4px solid var(--emerald);
+    padding: 20px 25px;
+    margin-top: 35px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: var(--plum);
+}
+
+footer {
+    background: #260c2c;
+    color: white;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+footer h2 {
+    color: white;
+    font-size: 36px;
+}
+
+footer p {
+    color: #e1d2e4;
+    font-size: 14px;
+}
+
+footer a {
+    color: #b9e0cd;
+}
+
+@media (max-width: 700px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .media-card {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav aria-label="Main navigation">
+    <a class="brand" href="#home">TIANNA COOPER.</a>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#product">Project</a>
+        <a href="#experience">Experience</a>
+        <a href="#ethics">Responsible AI</a>
+        <a href="#skills">Skills</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+
+    <div class="eyebrow">
+        Professional Portfolio / Innovation & Technology
+    </div>
+
+    <h1>
+        Insurance made simple.<br>
+        <em>Human expertise meets AI.</em>
+    </h1>
+
+    <p>
+        Introducing RIGHTAGENT — an AI-powered platform
+        designed to make insurance easier to understand
+        and connect consumers with licensed insurance
+        professionals.
+    </p>
+
+    <a class="button"
+       href="https://remix-rightagent-6790.ai.studio"
+       target="_blank" rel="noopener noreferrer">
+        Explore RIGHTAGENT ↗
+    </a>
+
+</header>
+
+<main>
+
+<section id="about">
+
+    <div class="eyebrow">01 / Meet the Creator</div>
+
+    <div class="about-layout">
+
+        <div class="monogram" aria-hidden="true">
+            <strong>TC.</strong>
+            <span>KNOWLEDGE. PURPOSE. INNOVATION.</span>
+        </div>
+
+        <div>
+            <h2>Driven by purpose.<br>Built with innovation.</h2>
+
+            <h3>Tianna Cooper</h3>
+
+            <p>
+                Criminology Student · Aspiring Attorney ·
+                Insurance & Technology
+            </p>
+
+            <p>
+                I am a junior at Barry University majoring
+                in Criminology with aspirations of becoming
+                an attorney. My professional interests include
+                law, insurance, entrepreneurship, and technology.
+            </p>
+
+            <p>
+                I bring critical thinking, insurance knowledge,
+                creativity, and problem-solving skills to the
+                development of solutions that address real-world
+                challenges.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="product">
+
+    <div class="eyebrow">02 / Featured Project</div>
+
+    <h2>Meet RIGHTAGENT.</h2>
+
+    <p class="section-intro">
+        A smarter approach to insurance education and
+        agent matching, designed around consumer needs,
+        privacy, and informed decision-making.
+    </p>
+
+    <div class="preview-frame">
+
+        <div class="preview-label">
+            RIGHTAGENT / APPLICATION PREVIEW
+        </div>
+
+        <img class="product-image"
+             src="Screenshot%202026-10-22%20134902.png"
+             alt="RIGHTAGENT homepage showing insurance education, agent matching, and the Ask Arya AI assistant.">
+
+    </div>
+
+    <div class="grid">
+
+        <article class="card">
+            <p class="number">01 / THE CHALLENGE</p>
+            <h3>Insurance can be overwhelming.</h3>
+            <p>
+                Consumers often struggle to understand
+                insurance terminology, identify suitable
+                coverage, and avoid unwanted solicitation.
+            </p>
+        </article>
+
+        <article class="card">
+            <p class="number">02 / THE SOLUTION</p>
+            <h3>Education meets connection.</h3>
+            <p>
+                RIGHTAGENT helps consumers explore life
+                insurance, health insurance, and annuities
+                while connecting them with licensed
+                insurance professionals.
+            </p>
+        </article>
+
+        <article class="card">
+            <p class="number">03 / MY CONTRIBUTION</p>
+            <h3>Industry knowledge matters.</h3>
+            <p>
+                I applied my insurance knowledge to establish
+                product requirements, educational features,
+                privacy controls, and agent verification
+                requirements.
+            </p>
+        </article>
+
+    </div>
+
+    <p class="quote">
+        Technology should simplify important decisions,
+        not replace the human expertise behind them.
+    </p>
+
+    <a class="button"
+       href="https://remix-rightagent-6790.ai.studio"
+       target="_blank" rel="noopener noreferrer">
+        Launch the RIGHTAGENT Prototype ↗
+    </a>
+
+    <p>
+        Explore the AI educational assistant, insurance
+        resources, and agent-matching experience.
+    </p>
+
+    <p class="media-note">
+        RIGHTAGENT is a project prototype. Insurance
+        information should be independently verified.
+    </p>
+
+</section>
+
+<div class="feature-band">
+
+<section>
+
+    <div class="eyebrow">Designed Around the Consumer</div>
+
+    <h2>Innovation with intention.</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>AI-Powered Education</h3>
+            <p>
+                Making complex insurance concepts easier
+                for everyday consumers to understand.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Consumer Privacy</h3>
+            <p>
+                Prioritizing user consent and control over
+                personal contact information.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Human Expertise</h3>
+            <p>
+                Preserving the important role of licensed
+                insurance professionals in personalized
+                insurance decisions.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+</div>
+
+<section id="experience">
+
+    <div class="eyebrow">03 / The Experience</div>
+
+    <h2>See innovation in action.</h2>
+
+    <p class="section-intro">
+        Explore the product's purpose, functionality,
+        and the reasoning behind its development.
+    </p>
+
+    <article class="media-card">
+
+        <p class="number">01 / MARKETING FILM</p>
+
+        <h3>Two Lives. One Connection.</h3>
+
+        <p>
+            Discover how RIGHTAGENT addresses challenges
+            experienced by both insurance consumers
+            and agents.
+        </p>
+
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/YJOuoR76KFE"
+            title="RIGHTAGENT marketing film"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+
+        <a class="button"
+           href="https://youtu.be/YJOuoR76KFE"
+           target="_blank" rel="noopener noreferrer">
+            Watch on YouTube ↗
+        </a>
+
+        <p class="media-note">
+            This marketing film contains AI-generated media.
+        </p>
+
+    </article>
+
+    <article class="media-card">
+
+        <p class="number">02 / INSTRUCTIONAL GUIDE</p>
+
+        <h3>Discover the RIGHTAGENT experience.</h3>
+
+        <p>
+            Learn how to navigate the platform, explore
+            insurance options, and connect with
+            insurance professionals.
+        </p>
+
+        <video controls playsinline preload="metadata"
+               aria-label="RIGHTAGENT instructional guide">
+            <source src="infomercial.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <a class="button" href="infomercial.mp4">
+            Open Instructional Guide ↗
+        </a>
+
+    </article>
+
+    <article class="media-card">
+
+        <p class="number">03 / ONE-MINUTE DEFENSE</p>
+
+        <h3>The judgment behind the innovation.</h3>
+
+        <p>
+            Hear my reasoning behind an important design
+            decision: using AI to educate consumers while
+            preserving the role of licensed insurance
+            professionals.
+        </p>
+
+        <video controls playsinline preload="metadata"
+               aria-label="RIGHTAGENT One-Minute Defense">
+            <source
+                src="RIGHTAGENT%20_%20One-Minute%20Defense.mp4"
+                type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <a class="button"
+           href="RIGHTAGENT%20_%20One-Minute%20Defense.mp4">
+            Open My Defense ↗
+        </a>
+
+    </article>
+
+</section>
+
+<div class="ethics">
+
+<section id="ethics">
+
+    <div class="eyebrow">04 / Ethics & Accountability</div>
+
+    <h2>Technology with human judgment.</h2>
+
+    <div class="grid">
+
+        <article class="card">
+
+            <p class="number">01 / ARTIFICIAL INTELLIGENCE</p>
+
+            <h3>How AI contributed</h3>
+
+            <p>
+                AI supported application development,
+                interface design, educational content,
+                and multimedia production.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <p class="number">02 / HUMAN CONTRIBUTION</p>
+
+            <h3>What I contributed</h3>
+
+            <p>
+                I established the product's purpose,
+                contributed insurance knowledge, and made
+                decisions regarding privacy, functionality,
+                and the consumer experience.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <p class="number">03 / RESPONSIBLE AI</p>
+
+            <h3>Where I drew the line</h3>
+
+            <p>
+                I chose to use AI as an educational
+                resource rather than a replacement for
+                licensed insurance professionals.
+                AI-generated insurance information
+                requires independent verification.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+</div>
+
+<section id="skills">
+
+    <div class="eyebrow">05 / Professional Competencies</div>
+
+    <h2>Skills & expertise.</h2>
+
+    <p class="section-intro">
+        RIGHTAGENT demonstrates my ability to combine
+        industry knowledge, critical thinking, creativity,
+        and emerging technology to address real-world needs.
+    </p>
+
+    <div class="skills">
+
+        <span>AI Evaluation</span>
+        <span>Prompt Development</span>
+        <span>Product Design</span>
+        <span>Insurance Knowledge</span>
+        <span>Ethical Decision-Making</span>
+        <span>Consumer Privacy</span>
+        <span>Critical Thinking</span>
+        <span>Problem-Solving</span>
+        <span>Multimedia Communication</span>
+        <span>Entrepreneurship</span>
+        <span>Website Development</span>
+        <span>GitHub Repository Management</span>
+
+    </div>
+
+</section>
+
+<section id="repository">
+
+    <div class="eyebrow">06 / Technical Portfolio</div>
+
+    <h2>Behind the showcase.</h2>
+
+    <p>
+        Explore the GitHub repository containing the
+        website code and media resources used to
+        present this professional portfolio.
+    </p>
+
+    <a class="button"
+       href="https://github.com/coopertianna60-source/RIGHTAGENT-Showcase"
+       target="_blank" rel="noopener noreferrer">
+        View Portfolio Repository ↗
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="eyebrow" style="color:#b9e0cd;">
+        Knowledge. Purpose. Innovation.
+    </div>
+
+    <h2>Tianna Cooper.</h2>
+
+    <p>
+        Barry University · Criminology · Aspiring Attorney
+    </p>
+
+    <p>
+        RIGHTAGENT | Professional Portfolio
+    </p>
+
+    <p>&copy; 2026 Tianna Cooper</p>
+
+    <a href="#home">Back to top ↑</a>
+
+</footer>
+
+</body>
+</html>
